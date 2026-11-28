@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Uploaded/private user documents
+backend/uploads/
+**/uploads/
+**/private-uploads/
+**/receipts/
+
+# Build output and logs
+dist/
+**/dist/
+build/
+*.log
+npm-debug.log*
+
+# Local tooling and OS files
+.DS_Store
+Thumbs.db
+.vscode/
